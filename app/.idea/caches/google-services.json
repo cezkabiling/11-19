@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640864977666",
+    "project_id": "kabiling-7426b",
+    "storage_bucket": "kabiling-7426b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640864977666:android:bc01213736e299359c781b",
+        "android_client_info": {
+          "package_name": "com.example.kabiling"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7LgvExzY6qFUglw10aN2z3wmpgT3p4DM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

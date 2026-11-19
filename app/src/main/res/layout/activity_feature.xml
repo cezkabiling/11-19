@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2D1977"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Top Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/imgFeatureLogo"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Logo"
+                android:src="@drawable/school_logo" />
+
+            <TextView
+                android:id="@+id/tvHomeDashboard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:text="Home / Dashboard"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvProfile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:text="Profile ▾"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- White Card Container -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Weekly Activity Bars Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="20dp">
+
+                    <!-- Monday -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                        <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Monday" android:textColor="#B0B0B0" android:textStyle="bold" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                            <View android:layout_width="200dp" android:layout_height="4dp" android:background="#5C7CE5" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="300dp" android:layout_height="4dp" android:background="#E74C3C" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="match_parent" android:layout_height="2dp" android:background="#E0E0E0"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Tuesday -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                        <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Tuesday" android:textColor="#B0B0B0" android:textStyle="bold" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                            <View android:layout_width="200dp" android:layout_height="4dp" android:background="#5C7CE5" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="350dp" android:layout_height="4dp" android:background="#E74C3C" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="match_parent" android:layout_height="2dp" android:background="#E0E0E0"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Wednesday -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                        <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Wednesday" android:textColor="#B0B0B0" android:textStyle="bold" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                            <View android:layout_width="150dp" android:layout_height="4dp" android:background="#5C7CE5" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="250dp" android:layout_height="4dp" android:background="#E74C3C" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="match_parent" android:layout_height="2dp" android:background="#E0E0E0"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Thursday -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                        <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Thursday" android:textColor="#B0B0B0" android:textStyle="bold" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                            <View android:layout_width="320dp" android:layout_height="4dp" android:background="#5C7CE5" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="380dp" android:layout_height="4dp" android:background="#E74C3C" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="match_parent" android:layout_height="2dp" android:background="#E0E0E0"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Friday -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView android:layout_width="80dp" android:layout_height="wrap_content" android:text="Friday" android:textColor="#B0B0B0" android:textStyle="bold" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                            <View android:layout_width="80dp" android:layout_height="4dp" android:background="#5C7CE5" android:layout_marginBottom="2dp"/>
+                            <View android:layout_width="200dp" android:layout_height="4dp" android:background="#E74C3C" android:layout_marginBottom="2dp"/>
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="2dp"
+                                android:background="#E0E0E0" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Table Header -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:background="#DCDCDC"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="12dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="User"
+                        android:textColor="#000000"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Item"
+                        android:textColor="#000000"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Row 1: Luna Valeria -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="8dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView android:layout_width="32dp" android:layout_height="32dp" android:background="@android:drawable/presence_online" android:gravity="center"/>
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Luna Valeria" android:textStyle="bold" android:textColor="#000"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="New | Registered: July 22, 2026" android:textSize="10sp" android:textColor="#666"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Pilot G tech 0.4" android:textColor="#333"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0"/>
+
+                <!-- Row 2: Ashianna Kim Fernandez -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="8dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView android:layout_width="32dp" android:layout_height="32dp" android:background="@android:drawable/presence_busy" android:gravity="center"/>
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ashianna Kim Fernandez" android:textStyle="bold" android:textColor="#000"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Recently | Registered: July 13, 2026" android:textSize="10sp" android:textColor="#666"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Valeria small claw clip" android:textColor="#333"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0"/>
+
+                <!-- Row 3: Amora Elyse Ledezma -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="8dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:background="@android:drawable/presence_away"
+                            android:gravity="center" />
+
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Amora Elyse Ledezma" android:textStyle="bold" android:textColor="#000"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Recently | Registered: July 10, 2026" android:textSize="10sp" android:textColor="#666"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Atomic Habits book" android:textColor="#333"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0"/>
+
+                <!-- Row 4: Sebastian Vincent Camero -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="8dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView android:layout_width="32dp" android:layout_height="32dp" android:background="@android:drawable/presence_online" android:gravity="center"/>
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sebastian Vincent Camero" android:textStyle="bold" android:textColor="#000"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Recently | Registered: July 10, 2026" android:textSize="10sp" android:textColor="#666"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Grey face towel" android:textColor="#333"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>
