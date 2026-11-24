@@ -38,6 +38,9 @@ dependencies {
     implementation(libs.constraintlayout)
     implementation(libs.material)
 
+    // CardView
+    implementation("androidx.cardview:cardview:1.0.0")
+
     // Firebase SDKs
     implementation(platform("com.google.firebase:firebase-bom:33.9.0"))
     implementation("com.google.firebase:firebase-auth")
