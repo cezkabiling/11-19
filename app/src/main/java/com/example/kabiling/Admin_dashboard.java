@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.view.inputmethod.EditorInfo;
+import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -15,6 +16,7 @@ public class Admin_dashboard extends AppCompatActivity {
     private EditText etSearchItem;
     private View btnSearch;
     private TextView btnAddLostItem;
+    private Button btnDraft;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -26,6 +28,7 @@ public class Admin_dashboard extends AppCompatActivity {
         etSearchItem = findViewById(R.id.etSearch);
         btnSearch = findViewById(R.id.btnSearch);
         btnAddLostItem = findViewById(R.id.btnAddLostItem);
+        btnDraft = findViewById(R.id.btnDraft);
 
         // ADD LOST ITEM BUTTON
         if (btnAddLostItem != null) {
@@ -34,6 +37,18 @@ public class Admin_dashboard extends AppCompatActivity {
                         Admin_dashboard.this,
                         lost_item_description.class
                 );
+                startActivity(intent);
+            });
+        }
+
+        // DRAFT BUTTON
+        if (btnDraft != null) {
+            btnDraft.setOnClickListener(v -> {
+                Intent intent = new Intent(
+                        Admin_dashboard.this,
+                        lost_item_description.class
+                );
+                intent.putExtra("OPEN_DRAFT", true);
                 startActivity(intent);
             });
         }
