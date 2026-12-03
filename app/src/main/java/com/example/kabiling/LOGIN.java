@@ -1,4 +1,3 @@
-
 package com.example.kabiling;
 
 import android.content.Intent;
@@ -25,12 +24,17 @@ public class LOGIN extends AppCompatActivity {
     private TextView tvForgotPassword, tvRegister;
 
     private FirebaseAuth mAuth;
+    private String userType = "STUDENT";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_login);
+
+        if (getIntent() != null && getIntent().hasExtra("USER_TYPE")) {
+            userType = getIntent().getStringExtra("USER_TYPE");
+        }
 
         View mainView = findViewById(R.id.main);
 
@@ -70,6 +74,7 @@ public class LOGIN extends AppCompatActivity {
                     LOGIN.this,
                     create_account.class
             );
+            intent.putExtra("USER_TYPE", userType);
             startActivity(intent);
         });
 
@@ -79,6 +84,7 @@ public class LOGIN extends AppCompatActivity {
                     LOGIN.this,
                     create_account.class
             );
+            intent.putExtra("USER_TYPE", userType);
             startActivity(intent);
         });
     }
@@ -117,10 +123,12 @@ public class LOGIN extends AppCompatActivity {
                                 Toast.LENGTH_SHORT
                         ).show();
 
-                        Intent intent = new Intent(
-                                LOGIN.this,
-                                DASHBOARD.class
-                        );
+                        Intent intent;
+                        if ("ADMIN".equals(userType)) {
+                            intent = new Intent(LOGIN.this, Admin_dashboard.class);
+                        } else {
+                            intent = new Intent(LOGIN.this, DASHBOARD.class);
+                        }
 
                         startActivity(intent);
                         finish();

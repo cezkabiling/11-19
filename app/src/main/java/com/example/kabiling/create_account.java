@@ -25,6 +25,7 @@ public class create_account extends AppCompatActivity {
     private Button btnCreateAccount;
     private TextView tvBackToLogin;
     private FirebaseAuth mAuth;
+    private String userType = "STUDENT";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -34,6 +35,10 @@ public class create_account extends AppCompatActivity {
 
         // Connect to Create Account XML
         setContentView(R.layout.activity_create_account);
+
+        if (getIntent() != null && getIntent().hasExtra("USER_TYPE")) {
+            userType = getIntent().getStringExtra("USER_TYPE");
+        }
 
         // Initialize Firebase Auth
         mAuth = FirebaseAuth.getInstance();
@@ -130,7 +135,12 @@ public class create_account extends AppCompatActivity {
                                     Toast.LENGTH_SHORT
                             ).show();
 
-                            Intent intent = new Intent(create_account.this, DASHBOARD.class);
+                            Intent intent;
+                            if ("ADMIN".equals(userType)) {
+                                intent = new Intent(create_account.this, Admin_dashboard.class);
+                            } else {
+                                intent = new Intent(create_account.this, DASHBOARD.class);
+                            }
                             intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
                             startActivity(intent);
                             finish();
@@ -153,7 +163,7 @@ public class create_account extends AppCompatActivity {
                     create_account.this,
                     LOGIN.class
             );
-
+            intent.putExtra("USER_TYPE", userType);
             startActivity(intent);
 
             // Close Create Account screen

@@ -1,10 +1,8 @@
-
 package com.example.kabiling;
 
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ImageView;
 import android.widget.TextView;
@@ -98,36 +96,15 @@ public class DASHBOARD extends AppCompatActivity {
         // LOST ITEM DESCRIPTION NAVIGATION
         // =====================================
 
-        TextView tvLostItemHeading =
-                findViewById(R.id.tvLostItemHeading);
+        TextView btnAddLostItem = findViewById(R.id.btnAddLostItem);
 
-        if (tvLostItemHeading != null) {
-            tvLostItemHeading.setOnClickListener(v -> {
-
-                Intent intent = new Intent(
-                        DASHBOARD.this,
-                        lost_item_description.class
-                );
-
-                startActivity(intent);
-            });
-        }
-
-        // =====================================
-        // DRAFT BUTTON
-        // =====================================
-
-        Button btnDraft = findViewById(R.id.btnDraft);
-
-        if (btnDraft != null) {
-            btnDraft.setOnClickListener(v -> {
+        if (btnAddLostItem != null) {
+            btnAddLostItem.setOnClickListener(v -> {
 
                 Intent intent = new Intent(
                         DASHBOARD.this,
                         lost_item_description.class
                 );
-
-                intent.putExtra("OPEN_DRAFT", true);
 
                 startActivity(intent);
             });

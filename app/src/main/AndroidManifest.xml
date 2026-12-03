@@ -12,9 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.KABILING">
 
-        <!-- LOGIN SCREEN (STARTING ACTIVITY) -->
+        <!-- ADMIN OR USER SCREEN (STARTING ACTIVITY) -->
         <activity
-            android:name=".LOGIN"
+            android:name=".Adminoruser"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -23,6 +23,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- LOGIN SCREEN -->
+        <activity
+            android:name=".LOGIN"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
 
         <!-- MAIN FEATURE -->
         <activity
@@ -45,6 +51,10 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".submitted"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Admin_dashboard"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

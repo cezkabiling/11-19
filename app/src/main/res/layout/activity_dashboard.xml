@@ -214,31 +214,25 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
-                android:gravity="center_vertical"
+                android:gravity="end|center_vertical"
                 android:layout_marginBottom="12dp">
 
                 <TextView
-                    android:id="@+id/tvLostItemHeading"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="Lost Item Description"
-                    android:textColor="#2E2884"
-                    android:textSize="16sp"
+                    android:id="@+id/btnAddLostItem"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:gravity="center"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:background="#E6B94F"
+                    android:text="+ Add lost item"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
                     android:textStyle="bold"
                     android:clickable="true"
                     android:focusable="true"
                     android:foreground="?attr/selectableItemBackground" />
 
-                <Button
-                    android:id="@+id/btnDraft"
-                    android:layout_width="wrap_content"
-                    android:layout_height="40dp"
-                    android:backgroundTint="#E6B94F"
-                    android:text="Draft"
-                    android:textColor="#FFFFFF"
-                    android:textAllCaps="false"
-                    android:textSize="13sp" />
             </LinearLayout>
 
             <!-- PROMOTIONAL BANNERS SECTION -->
@@ -281,7 +275,7 @@
 
                     <ImageView
                         android:layout_width="match_parent"
-                        android:layout_height="match_parent"
+                        android:layout_height="170dp"
                         android:scaleType="centerCrop"
                         android:src="@drawable/enrollment" />
                 </androidx.cardview.widget.CardView>
